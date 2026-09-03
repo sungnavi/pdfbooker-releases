@@ -1,15 +1,15 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "notes": "",
-  "pub_date": "2026-09-03T07:03:38.165Z",
+  "pub_date": "2026-09-03T08:22:16.245790Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU201SWdGTXQwK0dmaEZQbVpHRS9RV0pnNEptODRXMy92VkthbVRTZ0FyeHVVN3M3RlIycHZ4Z1k1MytoQkRrOVo2Vk5VcXJscUNkVS95TnJ1RHpUend3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4NDE5MDA5CWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKRjZrVGIvNFh3bE9VSmlteFk2NzNJb1cvN2VJS25FV2xjM0VPQUdaS0VyT0lzdjJ5M3BTRld0NUJ3dXRBOWJvYkNrQ0NkZ3RSajBlTVlPeWxieHYzQkE9PQo=",
-      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v0.1.1/PDFBooker_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU3FzRXVManhLVjROZ2JXcTlvZzlKOWc3T2dkeWx0WmZqSlJDSkx1OFRxbHhGakJSdzk3OTM1OThTMk55MXF0V3hLSk5NUVJNRThqTkE5c3p5NU11blE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4NDIzNjg0CWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKS1VCNVdPN1VHNk1MeHBaT2xLYjdlS0d1R1BSd0gxeDh2NktOQkNyVzRQTkVXSFlOcGhzeGluOERGSTJHaXUyd0VYbnNmcVlCQzVGNldRNHBvSlFaQ3c9PQo=",
+      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v0.1.2/PDFBooker_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU201SWdGTXQwK0dmaEZQbVpHRS9RV0pnNEptODRXMy92VkthbVRTZ0FyeHVVN3M3RlIycHZ4Z1k1MytoQkRrOVo2Vk5VcXJscUNkVS95TnJ1RHpUend3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4NDE5MDA5CWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKRjZrVGIvNFh3bE9VSmlteFk2NzNJb1cvN2VJS25FV2xjM0VPQUdaS0VyT0lzdjJ5M3BTRld0NUJ3dXRBOWJvYkNrQ0NkZ3RSajBlTVlPeWxieHYzQkE9PQo=",
-      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v0.1.1/PDFBooker_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU3FzRXVManhLVjROZ2JXcTlvZzlKOWc3T2dkeWx0WmZqSlJDSkx1OFRxbHhGakJSdzk3OTM1OThTMk55MXF0V3hLSk5NUVJNRThqTkE5c3p5NU11blE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4NDIzNjg0CWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKS1VCNVdPN1VHNk1MeHBaT2xLYjdlS0d1R1BSd0gxeDh2NktOQkNyVzRQTkVXSFlOcGhzeGluOERGSTJHaXUyd0VYbnNmcVlCQzVGNldRNHBvSlFaQ3c9PQo=",
+      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v0.1.2/PDFBooker_aarch64.app.tar.gz"
     }
   }
 }
