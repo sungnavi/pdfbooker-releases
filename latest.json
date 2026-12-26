@@ -1,23 +1,23 @@
 {
-  "version": "1.0.0",
-  "notes": "PDFBooker 1.0.0",
-  "pub_date": "2026-12-25T10:25:44.881Z",
+  "version": "1.0.1",
+  "notes": "Settings > License: enter your license key, refresh it and manage devices in one place. / 설정 > 라이선스에서 키 입력, 갱신, 사용 기기 관리를 한곳에서 할 수 있습니다.",
+  "pub_date": "2026-12-26T05:29:41.497Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU2tyWVdRNWxhOHFlZ2dFWW05Z2ZMUGRXNmEwK0M1YTl0ZStQa1NZcG1OK1RYL0c0UDNEaVZhN0lWQktRYmpkMTZxVnlGbENWTm9ZVzZPOGllK1UybkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk0MDYzCWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKZyswMUs5RmRMeXUwaWJBbjJsZVJPdGdtb2NUN2FYM3FrZStBeUtTK3NVV2Y1TExObXlrNnQvS2JNZzlWeW8vQm1pYTdVWTBwb0dDUXJTbWE0d2xIQVE9PQo=",
-      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.0/PDFBooker_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU21iZU83MGhsMWVBcUxiQWoxR2NQTklrVDFmanlOQ2dZN2RMVGJXbFRUUXZHVnZwYzNkdllTWVhKaGo5ek50cFZEamFPWitPVmNUcWUvOU1jamVhdFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYwOTQyCWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKaU0rVjZrTlkycTV1N0JOaGl3c2dJQVVQblZIVVZIbVlTaGpNL1pFU25MNmxvUUNHWkJwZm9SVnRLWjk0MndndFVMRm5jQldPcWdheXRWOTR0dU1PQkE9PQo=",
+      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.1/PDFBooker_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU2tyWVdRNWxhOHFlZ2dFWW05Z2ZMUGRXNmEwK0M1YTl0ZStQa1NZcG1OK1RYL0c0UDNEaVZhN0lWQktRYmpkMTZxVnlGbENWTm9ZVzZPOGllK1UybkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk0MDYzCWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKZyswMUs5RmRMeXUwaWJBbjJsZVJPdGdtb2NUN2FYM3FrZStBeUtTK3NVV2Y1TExObXlrNnQvS2JNZzlWeW8vQm1pYTdVWTBwb0dDUXJTbWE0d2xIQVE9PQo=",
-      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.0/PDFBooker_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU21iZU83MGhsMWVBcUxiQWoxR2NQTklrVDFmanlOQ2dZN2RMVGJXbFRUUXZHVnZwYzNkdllTWVhKaGo5ek50cFZEamFPWitPVmNUcWUvOU1jamVhdFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYwOTQyCWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKaU0rVjZrTlkycTV1N0JOaGl3c2dJQVVQblZIVVZIbVlTaGpNL1pFU25MNmxvUUNHWkJwZm9SVnRLWjk0MndndFVMRm5jQldPcWdheXRWOTR0dU1PQkE9PQo=",
+      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.1/PDFBooker_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU3B5WnRGUWNJRzFLOHpzSTJOSUFlY2xFMXA1Z1ZwdTROWVliRmFxdVJycDNhT2ZkUExyY1h0OTU2bUtsQUQrUkkrRmhYQkpPM29JdCtBZ3NpVzJJNlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk0MjM0CWZpbGU6UERGQm9va2VyXzEuMC4wX3g2NC1zZXR1cC5leGUKU09zL1djSm1UWDYxWTh0clU3MVhaTENSamRqNUpEUDAvUjBaZHhUMzlXdFh5eWMvaW50SmZ3cWsxWFJYdmZ2Z2t1ZTJ1ZERQYVVOYUdZZnZHV1BOQUE9PQo=",
-      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.0/PDFBooker_1.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU2xEbWV2K2FpZFZXWEVjekVMUGRyWk45QmRCc3k1N1FaRGtxOXhFWFFiRk5rU0YvWGRsVktyVFNQOWdVSFBITTVBQkVqekh4N0pId0tOTDlzN0tTVlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYyNzk1CWZpbGU6UERGQm9va2VyXzEuMC4xX3g2NC1zZXR1cC5leGUKcloyTmMrTERNdzRZM1dCalZDdDdzZDRSSlBRU3pnSzhpc2hJSDh4REVFQ3RBWkYyS2JGVEEycndHcW9lM2w2SHZVcjJXQ3pYUHgwV0JxWW5XVU82QXc9PQo=",
+      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.1/PDFBooker_1.0.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU3B5WnRGUWNJRzFLOHpzSTJOSUFlY2xFMXA1Z1ZwdTROWVliRmFxdVJycDNhT2ZkUExyY1h0OTU2bUtsQUQrUkkrRmhYQkpPM29JdCtBZ3NpVzJJNlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk0MjM0CWZpbGU6UERGQm9va2VyXzEuMC4wX3g2NC1zZXR1cC5leGUKU09zL1djSm1UWDYxWTh0clU3MVhaTENSamRqNUpEUDAvUjBaZHhUMzlXdFh5eWMvaW50SmZ3cWsxWFJYdmZ2Z2t1ZTJ1ZERQYVVOYUdZZnZHV1BOQUE9PQo=",
-      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.0/PDFBooker_1.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU2xEbWV2K2FpZFZXWEVjekVMUGRyWk45QmRCc3k1N1FaRGtxOXhFWFFiRk5rU0YvWGRsVktyVFNQOWdVSFBITTVBQkVqekh4N0pId0tOTDlzN0tTVlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYyNzk1CWZpbGU6UERGQm9va2VyXzEuMC4xX3g2NC1zZXR1cC5leGUKcloyTmMrTERNdzRZM1dCalZDdDdzZDRSSlBRU3pnSzhpc2hJSDh4REVFQ3RBWkYyS2JGVEEycndHcW9lM2w2SHZVcjJXQ3pYUHgwV0JxWW5XVU82QXc9PQo=",
+      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.1/PDFBooker_1.0.1_x64-setup.exe"
     }
   }
 }
