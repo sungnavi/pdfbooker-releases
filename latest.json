@@ -1,23 +1,23 @@
 {
-  "version": "1.0.3",
-  "notes": "Text boxes, stamps, watermarks and headers now draw Japanese, Chinese, Cyrillic, Greek, Arabic, Hebrew, Hindi, Thai and other scripts. Shortcuts on Windows are shown as Ctrl. Improved translations. / 텍스트 상자·도장·워터마크·머리글에 일본어·중국어·러시아어·그리스어·아랍어·히브리어·힌디어·태국어 등 여러 언어의 글자를 쓸 수 있습니다. Windows에서는 단축키가 Ctrl로 표시됩니다. 번역을 다듬었습니다.",
-  "pub_date": "2026-12-27T11:57:27.884Z",
+  "version": "1.0.4",
+  "notes": "The split panel shows part counts clearly in every language and its preview line sits exactly on the fold. Book and ebook language can be set to any of the 14 interface languages. / 분할 패널의 조각 수가 모든 언어에서 또렷하게 보이고, 미리 보기의 나눌 선이 접힌 자리에 정확히 놓입니다. 책과 전자책의 본문 언어를 화면 언어 14개 가운데서 고를 수 있습니다.",
+  "pub_date": "2026-12-31T12:35:11.507Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU29nRndOOHZoSUpxV3oyMWxISy9KVHBmYTN6ZEpzN1ZxMTkwWGpIb2ZCdVlOUDFmWFZrdzlOL0hOZEg5RjdGL0VFdno0aXZXdm90RTZRZlBHMU5uNFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcxODQyCWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKdFNjbnRSb29lRGFmS050NDBtTUNtWmQrV2t6Y1RUS2pqUjhQOFg4N1hwV001MSs2RHhJdTgyWkdpTVNhUkdCZFBFSnB3dDA2bFdoL3N5MmNCaVc5QXc9PQo=",
-      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.3/PDFBooker_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU2lwUGVCaEhNSDJSOEo4Mk9BQmhCTUVrWkw2ejVvZ0wwZU5pZkdpcXJQOThPcjVGaFcxRi9jaDJNQ2VGalE2Sjl1V05QM3I5VUlQRHE4d0h2Zkhob1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIwMzY1CWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKL1VPWFlmdzBGUExQZ2E1cXdjTlIrQXFBNEhVNUNxcDYrbDVDYjVaaVM2ZUp2ck1sSkJuSTNia2Vzek1tNFJuMkRyQVU2bFBnb1FTTEEvaGlGUnYrQ2c9PQo=",
+      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.4/PDFBooker_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU29nRndOOHZoSUpxV3oyMWxISy9KVHBmYTN6ZEpzN1ZxMTkwWGpIb2ZCdVlOUDFmWFZrdzlOL0hOZEg5RjdGL0VFdno0aXZXdm90RTZRZlBHMU5uNFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcxODQyCWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKdFNjbnRSb29lRGFmS050NDBtTUNtWmQrV2t6Y1RUS2pqUjhQOFg4N1hwV001MSs2RHhJdTgyWkdpTVNhUkdCZFBFSnB3dDA2bFdoL3N5MmNCaVc5QXc9PQo=",
-      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.3/PDFBooker_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU2lwUGVCaEhNSDJSOEo4Mk9BQmhCTUVrWkw2ejVvZ0wwZU5pZkdpcXJQOThPcjVGaFcxRi9jaDJNQ2VGalE2Sjl1V05QM3I5VUlQRHE4d0h2Zkhob1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIwMzY1CWZpbGU6UERGQm9va2VyLmFwcC50YXIuZ3oKL1VPWFlmdzBGUExQZ2E1cXdjTlIrQXFBNEhVNUNxcDYrbDVDYjVaaVM2ZUp2ck1sSkJuSTNia2Vzek1tNFJuMkRyQVU2bFBnb1FTTEEvaGlGUnYrQ2c9PQo=",
+      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.4/PDFBooker_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU3ZEbVlLMHlzdWxLb2pOeWdFUjRNVWNQbUpWMFN4a1JMU0RUQ3BMcUhjSTRVdno5ZCtqUnJKZWdLa01WQnk0Wi8zMys0cmRSMml6RUVnV0NHUjlONkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcyMjk2CWZpbGU6UERGQm9va2VyXzEuMC4zX3g2NC1zZXR1cC5leGUKWFNjbGNEWDFkVE5rdkhoR2F3UGtUNjhSSW1ZaGJXWDhLMWVwNUdnVnFKb1RMRmpMV2dFS2pRa1RLK3h6K0g3aHEzcHBGVW5RQVZxVHdDYXl3WWRiRHc9PQo=",
-      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.3/PDFBooker_1.0.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU2dxNkNGdlNUN1RQeDVvMllPWG5jSm8vREpucUpqM3ppSGhXekhZeDVVZDQyaWJYd0tHT3JXeWlkMjlpRi9MTkgwbWtiVjczVE5XMFdkNXRCL2RndVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE5NzExCWZpbGU6UERGQm9va2VyXzEuMC40X3g2NC1zZXR1cC5leGUKVFo1bkd4Tkt0ajl5SVowTE1rWmJVTXFzZ01KUTJTWkZESHE1UU1FUUU4Slh5VDN0dUVrNUZ1T3hNY0E0WmJXNUtZWkJrTlRRWlZncFI5YlVMMkdIQ3c9PQo=",
+      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.4/PDFBooker_1.0.4_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU3ZEbVlLMHlzdWxLb2pOeWdFUjRNVWNQbUpWMFN4a1JMU0RUQ3BMcUhjSTRVdno5ZCtqUnJKZWdLa01WQnk0Wi8zMys0cmRSMml6RUVnV0NHUjlONkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcyMjk2CWZpbGU6UERGQm9va2VyXzEuMC4zX3g2NC1zZXR1cC5leGUKWFNjbGNEWDFkVE5rdkhoR2F3UGtUNjhSSW1ZaGJXWDhLMWVwNUdnVnFKb1RMRmpMV2dFS2pRa1RLK3h6K0g3aHEzcHBGVW5RQVZxVHdDYXl3WWRiRHc9PQo=",
-      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.3/PDFBooker_1.0.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUlPMzZZT09qU2dxNkNGdlNUN1RQeDVvMllPWG5jSm8vREpucUpqM3ppSGhXekhZeDVVZDQyaWJYd0tHT3JXeWlkMjlpRi9MTkgwbWtiVjczVE5XMFdkNXRCL2RndVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE5NzExCWZpbGU6UERGQm9va2VyXzEuMC40X3g2NC1zZXR1cC5leGUKVFo1bkd4Tkt0ajl5SVowTE1rWmJVTXFzZ01KUTJTWkZESHE1UU1FUUU4Slh5VDN0dUVrNUZ1T3hNY0E0WmJXNUtZWkJrTlRRWlZncFI5YlVMMkdIQ3c9PQo=",
+      "url": "https://github.com/sungnavi/pdfbooker-releases/releases/download/v1.0.4/PDFBooker_1.0.4_x64-setup.exe"
     }
   }
 }
